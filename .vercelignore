@@ -1,0 +1,13 @@
+.env
+.env.local
+.git
+.gitignore
+.venv
+node_modules
+web/node_modules
+web/dist
+.pytest_cache
+**/__pycache__
+**/*.pyc
+Data/logs
+Data/chroma_test

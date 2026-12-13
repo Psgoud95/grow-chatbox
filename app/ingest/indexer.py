@@ -20,7 +20,15 @@ from app.ingest.manifest import load_manifest
 
 def get_embedding_function():
     """Chroma's ONNX port of sentence-transformers/all-MiniLM-L6-v2 (384-d)."""
-    return embedding_functions.ONNXMiniLM_L6_V2(preferred_providers=["CPUExecutionProvider"])
+    import os
+    from pathlib import Path
+
+    model_cls = embedding_functions.ONNXMiniLM_L6_V2
+    # Serverless bundles are read-only, so the model cache must live in /tmp.
+    if os.environ.get("VERCEL"):
+        cache = Path(os.environ.get("CHROMA_MODEL_DIR", "/tmp/chroma-models"))
+        model_cls.DOWNLOAD_PATH = cache / model_cls.MODEL_NAME
+    return model_cls(preferred_providers=["CPUExecutionProvider"])
 
 
 def get_client() -> chromadb.PersistentClient:
@@ -114,7 +122,11 @@ def build_index(force: bool = False) -> dict[str, Any]:
         "pruned": len(stale),
         "built_at": iso_now(),
     }
-    write_json(settings.index_dir / "index_manifest.json", manifest_payload)
+    try:
+        write_json(settings.index_dir / "index_manifest.json", manifest_payload)
+    except OSError:
+        # Read-only bundle (serverless cold-start rebuild): the payload is still returned.
+        pass
     return manifest_payload
 
 

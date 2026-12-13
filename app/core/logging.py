@@ -44,11 +44,16 @@ def configure_logging(level: str = "INFO", log_file: Path | None = None) -> None
     root.addHandler(stream)
 
     if log_file is not None:
-        log_file.parent.mkdir(parents=True, exist_ok=True)
-        file_handler = logging.FileHandler(log_file, encoding="utf-8")
-        file_handler.setFormatter(JsonFormatter())
-        root.addHandler(file_handler)
-        _LOG_PATH = log_file
+        # A read-only bundle (serverless) keeps the stdout handler only.
+        try:
+            log_file.parent.mkdir(parents=True, exist_ok=True)
+            file_handler = logging.FileHandler(log_file, encoding="utf-8")
+        except OSError as exc:
+            root.warning("file logging disabled: %s", exc)
+        else:
+            file_handler.setFormatter(JsonFormatter())
+            root.addHandler(file_handler)
+            _LOG_PATH = log_file
 
     logging.getLogger("httpx").setLevel("WARNING")
     logging.getLogger("chromadb").setLevel("WARNING")

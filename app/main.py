@@ -15,19 +15,27 @@ from starlette.exceptions import HTTPException as StarletteHTTPException
 from app.api.routes import router
 from app.core.config import get_settings
 from app.core.errors import AppError
-from app.core.logging import configure_logging, trace_id_var
+from app.core.logging import configure_logging, get_logger, log_event, trace_id_var
+from app.core.runtime import prepare_filesystem
 from app.services.orchestrator import Orchestrator
+
+logger = get_logger(__name__)
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     settings = get_settings()
+    # Serverless hosts mount the bundle read-only; stage the index in /tmp first.
+    staged = prepare_filesystem()
     configure_logging("INFO", settings.data_dir / "logs" / "app.log")
+    if staged:
+        log_event(logger, "filesystem_staged", **staged)
     try:
         app.state.orchestrator = await asyncio.to_thread(Orchestrator)
     except Exception as exc:  # noqa: BLE001 - health endpoint reports degraded mode
         app.state.orchestrator = None
         app.state.startup_error = str(exc)
+        log_event(logger, "startup_failed", error=str(exc)[:300])
     yield
 
 

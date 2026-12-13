@@ -276,16 +276,17 @@ insufficiency) and fails if any answer breaks the contract. `make lint` is a syn
 
 ## 12. Deployment
 
-| Piece | URL | Host |
+| Piece | URL | Vercel project |
 |---|---|---|
-| Chat UI | <https://grow-chatbox.vercel.app> | Vercel |
-| API | <https://grow-chatbox-api.onrender.com> | Render (free instance, sleeps when idle) |
+| Chat UI | <https://grow-chatbox.vercel.app> | `grow-chatbox` (static Vite build) |
+| API | <https://grow-chatbox-api.vercel.app> | `grow-chatbox-api` (Python 3.12, FastAPI preset) |
 
-The API needs a long-lived process with a writable disk, so it runs on Render via
-[`render.yaml`](render.yaml); Vercel hosts the static React build. Full steps, environment
-variables and the all-Vercel caveats: [`docs/deployment.md`](docs/deployment.md).
-
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Psgoud95/grow-chatbox)
+Both run on Vercel from this repository. The API function stages `Data/chroma` into `/tmp`
+at startup (`app/core/runtime.py`), caches the ONNX model in `/tmp`, and logs to stdout,
+because the bundle is read-only; its bundle is ~400 MB against the 500 MB Python limit.
+Set `GROQ_API_KEY` in the `grow-chatbox-api` project's environment to switch from
+`extractive` to `llm` mode. `render.yaml` remains as an alternative long-lived host.
+Steps, environment variables and failure modes: [`docs/deployment.md`](docs/deployment.md).
 
 ---
 
