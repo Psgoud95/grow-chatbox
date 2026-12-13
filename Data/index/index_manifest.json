@@ -1,0 +1,12 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "collection": "groww_hdfc_faq",
+  "corpus_version": "2026-12-07",
+  "chunks": 62,
+  "indexed": 62,
+  "upserted": 62,
+  "unchanged": 0,
+  "pruned": 0,
+  "built_at": "2026-12-07T14:07:10Z"
+}

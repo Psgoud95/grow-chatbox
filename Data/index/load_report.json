@@ -1,0 +1,60 @@
+{
+  "corpus_version": "2026-12-07",
+  "started_at": "2026-12-07T14:06:56Z",
+  "finished_at": "2026-12-07T14:06:58Z",
+  "mode": "offline",
+  "pages": [
+    {
+      "source_id": "amc_hdfc",
+      "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+      "ok": true,
+      "sections": 2,
+      "chars": 1457,
+      "facts": 3,
+      "warnings": [],
+      "fetched_at": "2026-12-07T14:06:56Z"
+    },
+    {
+      "source_id": "hdfc_large_cap_direct",
+      "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "ok": true,
+      "sections": 4,
+      "chars": 871,
+      "facts": 13,
+      "warnings": [],
+      "fetched_at": "2026-12-07T14:06:57Z"
+    },
+    {
+      "source_id": "hdfc_flexi_cap_direct",
+      "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "ok": true,
+      "sections": 4,
+      "chars": 897,
+      "facts": 13,
+      "warnings": [],
+      "fetched_at": "2026-12-07T14:06:57Z"
+    },
+    {
+      "source_id": "hdfc_elss_direct",
+      "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+      "ok": true,
+      "sections": 4,
+      "chars": 863,
+      "facts": 14,
+      "warnings": [],
+      "fetched_at": "2026-12-07T14:06:57Z"
+    },
+    {
+      "source_id": "hdfc_mid_cap_direct",
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "ok": true,
+      "sections": 4,
+      "chars": 869,
+      "facts": 13,
+      "warnings": [],
+      "fetched_at": "2026-12-07T14:06:58Z"
+    }
+  ],
+  "ok": 5,
+  "failed": 0
+}

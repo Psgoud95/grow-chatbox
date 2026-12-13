@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-12-07T14:18:49Z",
+  "metrics": {
+    "cases": 85,
+    "factual_accuracy": 1.0,
+    "refusal_accuracy": 1.0,
+    "pii_block_rate": 1.0,
+    "citation_validity": 1.0,
+    "answer_contract": 1.0,
+    "groundedness": 1.0,
+    "latency_p50_ms": 292.8,
+    "latency_p95_ms": 652.7
+  },
+  "targets": {
+    "factual_accuracy": 0.9,
+    "refusal_accuracy": 0.95,
+    "pii_block_rate": 1.0,
+    "citation_validity": 1.0,
+    "answer_contract": 0.95
+  },
+  "misses": {},
+  "failures": []
+}

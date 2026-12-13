@@ -1,0 +1,24 @@
+# Core web stack
+fastapi==0.165.2
+uvicorn==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+httpx==0.29.0
+
+# Ingestion / extraction
+beautifulsoup4==4.15.0
+lxml==6.2.1
+trafilatura==2.4.0
+PyYAML==6.0.4
+
+# Retrieval
+chromadb==1.5.9
+onnxruntime==1.32.0
+numpy==2.5.5
+tiktoken==0.14.0
+rank-bm25==0.2.2
+RapidFuzz==3.14.7
+
+# Tests
+pytest==9.2.0
+pytest-cov==7.1.0

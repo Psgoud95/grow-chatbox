@@ -1,0 +1,260 @@
+{
+  "amc_hdfc": {
+    "amc_aum": {
+      "value": "₹9,33,671.14Cr",
+      "section": "AMC overview",
+      "confidence": 0.9
+    },
+    "amc_scheme_count": {
+      "value": "84",
+      "section": "AMC overview",
+      "confidence": 0.9
+    },
+    "amc_age": {
+      "value": "26 years",
+      "section": "AMC overview",
+      "confidence": 0.85
+    }
+  },
+  "hdfc_large_cap_direct": {
+    "category": "Large Cap",
+    "scheme": "HDFC Large Cap Fund",
+    "expense_ratio_direct": {
+      "value": "1.00%",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "min_sip": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "aum": {
+      "value": "₹37,466.30 Cr",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "nav": {
+      "value": "₹1,286.99",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "rating": {
+      "value": "4",
+      "section": "Scheme snapshot",
+      "confidence": 0.8
+    },
+    "riskometer": {
+      "value": "Very High",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "benchmark": {
+      "value": "NIFTY 100 Total Return Index",
+      "section": "Fund benchmark",
+      "confidence": 0.95
+    },
+    "exit_load": {
+      "value": "1% if redeemed within 1 year",
+      "section": "Exit load",
+      "confidence": 0.9
+    },
+    "stamp_duty": {
+      "value": "0.005%",
+      "section": "Exit load",
+      "confidence": 0.85
+    },
+    "min_lumpsum": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "fund_manager": {
+      "value": "Rahul Baijal",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    }
+  },
+  "hdfc_flexi_cap_direct": {
+    "category": "Flexi Cap",
+    "scheme": "HDFC Flexi Cap Fund",
+    "expense_ratio_direct": {
+      "value": "0.74%",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "min_sip": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "aum": {
+      "value": "₹1,10,441.27 Cr",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "nav": {
+      "value": "₹2,438.96",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "rating": {
+      "value": "5",
+      "section": "Scheme snapshot",
+      "confidence": 0.8
+    },
+    "riskometer": {
+      "value": "Very High",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "benchmark": {
+      "value": "NIFTY 500 Total Return Index",
+      "section": "Fund benchmark",
+      "confidence": 0.95
+    },
+    "exit_load": {
+      "value": "1% if redeemed within 1 year",
+      "section": "Exit load",
+      "confidence": 0.9
+    },
+    "stamp_duty": {
+      "value": "0.005%",
+      "section": "Exit load",
+      "confidence": 0.85
+    },
+    "min_lumpsum": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "fund_manager": {
+      "value": "Dhruv Muchhal",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    }
+  },
+  "hdfc_elss_direct": {
+    "category": "ELSS",
+    "scheme": "HDFC ELSS Tax Saver Fund",
+    "expense_ratio_direct": {
+      "value": "1.18%",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "min_sip": {
+      "value": "₹500",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "aum": {
+      "value": "₹15,108.43 Cr",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "nav": {
+      "value": "₹1,590.96",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "rating": {
+      "value": "5",
+      "section": "Scheme snapshot",
+      "confidence": 0.8
+    },
+    "riskometer": {
+      "value": "Very High",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "lock_in": {
+      "value": "3 years",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "benchmark": {
+      "value": "NIFTY 500 Total Return Index",
+      "section": "Fund benchmark",
+      "confidence": 0.95
+    },
+    "exit_load": {
+      "value": "Nil",
+      "section": "Exit load",
+      "confidence": 0.8
+    },
+    "stamp_duty": {
+      "value": "0.005%",
+      "section": "Exit load",
+      "confidence": 0.85
+    },
+    "min_lumpsum": {
+      "value": "₹500",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "fund_manager": {
+      "value": "Amar Kalkundrikar",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    }
+  },
+  "hdfc_mid_cap_direct": {
+    "category": "Mid Cap",
+    "scheme": "HDFC Mid Cap Fund",
+    "expense_ratio_direct": {
+      "value": "0.73%",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "min_sip": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "aum": {
+      "value": "₹1,00,687.07 Cr",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "nav": {
+      "value": "₹231.60",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "rating": {
+      "value": "4",
+      "section": "Scheme snapshot",
+      "confidence": 0.8
+    },
+    "riskometer": {
+      "value": "Very High",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "benchmark": {
+      "value": "NIFTY Midcap 150 Total Return Index",
+      "section": "Fund benchmark",
+      "confidence": 0.95
+    },
+    "exit_load": {
+      "value": "1% if redeemed within 1 year",
+      "section": "Exit load",
+      "confidence": 0.9
+    },
+    "stamp_duty": {
+      "value": "0.005%",
+      "section": "Exit load",
+      "confidence": 0.85
+    },
+    "min_lumpsum": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "fund_manager": {
+      "value": "Chirag Setalvad",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    }
+  }
+}

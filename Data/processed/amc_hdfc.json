@@ -1,0 +1,44 @@
+{
+  "source_id": "amc_hdfc",
+  "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+  "title": "HDFC Mutual Fund — AMC Overview",
+  "doc_type": "amc",
+  "scheme": null,
+  "category": null,
+  "fetched_at": "2026-12-07T14:06:56Z",
+  "content_hash": "0cd2f007fbfd0be8f0680a30a4f581db4e4fdce260e990bdeabc3eef8e378501",
+  "extractor": "bs4+layout-main/v1",
+  "sections": [
+    {
+      "heading": "AMC overview",
+      "level": 2,
+      "text": "HDFC Mutual Fund AUM: ₹9,33,671.14Cr No of Schemes: 84 AMC Age: 26 years HDFC Asset Management Company Ltd., or HDFC Mutual Fund, is currently the largest mutual fund and actively managed equity mutual fund in India. It is one of the most profitable asset management companies (AMC) in the country. The company serviced more than 75000 empanelled distribution partners through 210 branches spread across more than 200 cities in India. HDFC Asset Management Company Ltd. received approval to act as an AMC from SEBI back on 30 June 2000 under the registration number MF/044/00/6. It also offers portfolio management/non-binding investment advisory services since 18 September 2016 under the registration code PM /INP000000506 from SEBI.",
+      "order": 1
+    },
+    {
+      "heading": "Key information",
+      "level": 2,
+      "text": "Mutual fund name: HDFC Mutual Fund Asset management company name: HDFC Mutual Fund AMC Incorporation Date: 10 Dec 1999 Sponsor name: HDFC Ltd. Abrdn Investment Management Limited (AIML) erstwhile (Standard Life Investments): Trustee organisation HDFC Trustee Company Ltd: Name of trustees Mr. Vimal Bhandari (Chairman): Mr. V.Srinivasa Rangan (Director) Mr. Mehernosh Kapadia (Independent Director): Mr. Dindayal Jalan (Independent Director) CIO: Head – Equities: Chirag Setalvad, Head – Fixed Income: Shobhit Mehrotra MD: Mr. Navneet Munot CEO: Navneet Munot(Chief Executive Officer) Compliance Officer: Ms. Supriya Sapre Investor Service Officer: Mr. Sameer Sakseria Total AUM (as of end of last quarter): ₹9,33,671.14Cr",
+      "order": 2
+    }
+  ],
+  "facts": {
+    "amc_aum": {
+      "value": "₹9,33,671.14Cr",
+      "section": "AMC overview",
+      "confidence": 0.9
+    },
+    "amc_scheme_count": {
+      "value": "84",
+      "section": "AMC overview",
+      "confidence": 0.9
+    },
+    "amc_age": {
+      "value": "26 years",
+      "section": "AMC overview",
+      "confidence": 0.85
+    }
+  },
+  "warnings": [],
+  "html_hash": "11a970d149068628484bffc8a866494c73f161950e5bfb55378e1792e76fac3a"
+}

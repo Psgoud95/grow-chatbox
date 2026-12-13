@@ -1,0 +1,67 @@
+Q: What is the expense ratio of HDFC Mid Cap?
+  schemes=['hdfc_mid_cap_direct'] fact=['expense_ratio'] sufficient=True best_sim=0.876 best_lex=12.0879
+   - hdfc_mid_cap_direct::scheme-snapshot::000 | Scheme snapshot | score=0.0516 d=0.876 l=12.09 | Expense ratio: 0.73%.
+   - hdfc_mid_cap_direct::scheme-snapshot::003 | Scheme snapshot | score=0.0392 d=0.718 l=3.62 | Rating: 4.
+   - hdfc_mid_cap_direct::scheme-snapshot::001 | Scheme snapshot | score=0.0365 d=0.668 l=3.36 | Minimum SIP: ₹100.
+   - hdfc_mid_cap_direct::scheme-snapshot::011 | Scheme snapshot | score=0.0362 d=0.637 l=4.02 | The HDFC Mid Cap Fund Direct Growth is rated Very High risk.
+
+Q: ELSS lock-in period
+  schemes=['hdfc_elss_direct'] fact=['lock_in'] sufficient=True best_sim=0.4996 best_lex=8.1379
+   - hdfc_elss_direct::scheme-snapshot::007 | Scheme snapshot | score=0.0516 d=0.500 l=8.14 | ELSS 3Y Lock-in.
+   - hdfc_elss_direct::scheme-snapshot::010 | Scheme snapshot | score=0.0401 d=0.252 l=1.59 | Amar Kalkundrikar is the Current Fund Manager of HDFC ELSS Tax Saver Fund Direct Plan Growth fund.
+   - hdfc_elss_direct::scheme-snapshot::005 | Scheme snapshot | score=0.0392 d=0.270 l=1.36 | Latest NAV: ₹1,590.96.
+   - hdfc_elss_direct::scheme-snapshot::008 | Scheme snapshot | score=0.0389 d=0.237 l=1.49 | HDFC ELSS Tax Saver Fund Direct Plan Growth is a Equity Mutual Fund Scheme launched by HDFC Mutual Fund.
+
+Q: Minimum SIP for HDFC Large Cap
+  schemes=['hdfc_large_cap_direct'] fact=['min_sip'] sufficient=True best_sim=0.8013 best_lex=8.3199
+   - hdfc_large_cap_direct::scheme-snapshot::001 | Scheme snapshot | score=0.0516 d=0.801 l=8.32 | Minimum SIP: ₹100.
+   - hdfc_large_cap_direct::scheme-snapshot::012 | Scheme snapshot | score=0.0508 d=0.788 l=7.82 | Minimum SIP Investment is set to ₹100.
+   - hdfc_large_cap_direct::scheme-snapshot::011 | Scheme snapshot | score=0.0346 d=0.549 l=3.91 | The HDFC Large Cap Fund Direct Growth is rated Very High risk.
+   - hdfc_large_cap_direct::scheme-snapshot::013 | Scheme snapshot | score=0.0378 d=0.623 l=4.92 | Minimum Lumpsum Investment is ₹100.
+
+Q: exit load on HDFC Equity Fund
+  schemes=['hdfc_flexi_cap_direct'] fact=['exit_load'] sufficient=True best_sim=0.6885 best_lex=7.9652
+   - hdfc_flexi_cap_direct::scheme-snapshot::014 | Scheme snapshot | score=0.0496 d=0.643 l=7.97 | Exit load of 1% if redeemed within 1 year.
+   - hdfc_flexi_cap_direct::exit-load::016 | Exit load | score=0.0488 d=0.688 l=7.38 | Exit load of 1% if redeemed within 1 year Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st
+   - hdfc_flexi_cap_direct::scheme-snapshot::007 | Scheme snapshot | score=0.0361 d=0.466 l=3.22 | HDFC Flexi Cap Direct Plan Growth HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by
+   - hdfc_flexi_cap_direct::scheme-snapshot::006 | Scheme snapshot | score=0.0182 d=0.000 l=1.19 | HDFC Flexi Cap Fund is rated Very High risk on the riskometer.
+
+Q: Who manages HDFC Flexi Cap?
+  schemes=['hdfc_flexi_cap_direct'] fact=['fund_basics'] sufficient=True best_sim=0.7704 best_lex=4.0134
+   - hdfc_flexi_cap_direct::scheme-snapshot::003 | Scheme snapshot | score=0.0417 d=0.770 l=3.52 | Rating: 5.
+   - hdfc_flexi_cap_direct::scheme-snapshot::009 | Scheme snapshot | score=0.0401 d=0.676 l=3.82 | Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund.
+   - hdfc_flexi_cap_direct::scheme-snapshot::011 | Scheme snapshot | score=0.0410 d=0.707 l=3.82 | The HDFC Flexi Cap Direct Plan Growth is rated Very High risk.
+   - hdfc_flexi_cap_direct::scheme-snapshot::007 | Scheme snapshot | score=0.0400 d=0.663 l=4.01 | HDFC Flexi Cap Direct Plan Growth HDFC Flexi Cap Direct Plan Growth is a Equity Mutual Fund Scheme launched by
+
+Q: benchmark of hdfc elss
+  schemes=['hdfc_elss_direct'] fact=['benchmark'] sufficient=True best_sim=0.6615 best_lex=6.8202
+   - hdfc_elss_direct::fund-benchmark::015 | Fund benchmark | score=0.0512 d=0.644 l=6.82 | Fund benchmark: NIFTY 500 Total Return Index.
+   - hdfc_elss_direct::scheme-snapshot::006 | Scheme snapshot | score=0.0392 d=0.599 l=2.79 | HDFC ELSS Tax Saver Fund is rated Very High risk on the riskometer.
+   - hdfc_elss_direct::scheme-snapshot::007 | Scheme snapshot | score=0.0382 d=0.552 l=2.87 | ELSS 3Y Lock-in.
+   - hdfc_elss_direct::scheme-snapshot::003 | Scheme snapshot | score=0.0403 d=0.662 l=2.48 | Rating: 5.
+
+Q: How to download capital gains statement
+  schemes=[] fact=['statement'] sufficient=False best_sim=0.2983 best_lex=0.0
+   - hdfc_elss_direct::scheme-snapshot::009 | Scheme snapshot | score=0.0169 d=0.290 l=0.00 | This scheme was made available to investors on 10 Dec 1999.
+   - amc_hdfc::key-information::001 | Key information | score=0.0164 d=0.298 l=0.00 | Mutual fund name: HDFC Mutual Fund Asset management company name: HDFC Mutual Fund AMC Incorporation Date: 10 
+   - hdfc_large_cap_direct::exit-load::016 | Exit load | score=0.0164 d=0.286 l=0.00 | Exit load of 1% if redeemed within 1 year Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st
+   - hdfc_elss_direct::scheme-snapshot::004 | Scheme snapshot | score=0.0167 d=0.288 l=0.00 | NAV as of 04 Dec '26.
+
+Q: How many schemes does HDFC Mutual Fund have?
+  schemes=['amc_hdfc'] fact=['amc'] sufficient=True best_sim=0.7066 best_lex=3.9925
+   - amc_hdfc::amc-overview::000 | AMC overview | score=0.0397 d=0.707 l=3.99 | HDFC Mutual Fund AUM: ₹9,33,671.14Cr No of Schemes: 84 AMC Age: 26 years HDFC Asset Management Company Ltd., o
+   - amc_hdfc::key-information::001 | Key information | score=0.0391 d=0.696 l=2.66 | Mutual fund name: HDFC Mutual Fund Asset management company name: HDFC Mutual Fund AMC Incorporation Date: 10 
+
+Q: what about the mid cap one?
+  schemes=['hdfc_mid_cap_direct'] fact=[] sufficient=True best_sim=0.4755 best_lex=2.9187
+   - hdfc_mid_cap_direct::scheme-snapshot::003 | Scheme snapshot | score=0.0417 d=0.475 l=2.57 | Rating: 4.
+   - hdfc_mid_cap_direct::scheme-snapshot::005 | Scheme snapshot | score=0.0411 d=0.455 l=2.48 | Latest NAV: ₹231.60.
+   - hdfc_mid_cap_direct::scheme-snapshot::001 | Scheme snapshot | score=0.0395 d=0.412 l=2.38 | Minimum SIP: ₹100.
+   - hdfc_mid_cap_direct::scheme-snapshot::011 | Scheme snapshot | score=0.0383 d=0.351 l=2.85 | The HDFC Mid Cap Fund Direct Growth is rated Very High risk.
+
+Q: Who is the RBI governor?
+  schemes=[] fact=[] sufficient=False best_sim=0.347 best_lex=0.0
+   - hdfc_flexi_cap_direct::scheme-snapshot::009 | Scheme snapshot | score=0.0172 d=0.347 l=0.00 | Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund.
+   - hdfc_elss_direct::scheme-snapshot::002 | Scheme snapshot | score=0.0164 d=0.337 l=0.00 | Fund size (AUM): ₹15,108.43 Cr.
+   - hdfc_large_cap_direct::scheme-snapshot::001 | Scheme snapshot | score=0.0167 d=0.337 l=0.00 | Minimum SIP: ₹100.
+   - hdfc_flexi_cap_direct::scheme-snapshot::002 | Scheme snapshot | score=0.0169 d=0.342 l=0.00 | Fund size (AUM): ₹1,10,441.27 Cr.

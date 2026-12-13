@@ -1,0 +1,19 @@
+{
+  "corpus_version": "2026-12-07",
+  "total_chunks": 62,
+  "per_source": {
+    "amc_hdfc": 2,
+    "hdfc_large_cap_direct": 15,
+    "hdfc_flexi_cap_direct": 15,
+    "hdfc_elss_direct": 15,
+    "hdfc_mid_cap_direct": 15
+  },
+  "tokens": {
+    "min": 17,
+    "median": 25,
+    "max": 210
+  },
+  "fact_atoms": 60,
+  "max_token_violations": 0,
+  "warnings": []
+}

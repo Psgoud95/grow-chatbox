@@ -1,0 +1,89 @@
+﻿Q: What is the expense ratio of HDFC Mid Cap?
+   verdict=answered mode=extractive conf=0.75
+   A: The expense ratio of HDFC Mid Cap Fund is 0.73%.
+   cite: HDFC Mid Cap Fund ΓÇö Direct Growth | https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+   timings: {'guard': 22.91, 'retrieve': 1239.56, 'validate': 1.01}
+
+Q: ELSS lock-in period?
+   verdict=answered mode=extractive conf=0.75
+   A: HDFC ELSS Tax Saver Fund has a lock-in period of 3 years.
+   cite: HDFC ELSS Tax Saver Fund ΓÇö Direct Plan Growth | https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+   timings: {'guard': 0.15, 'retrieve': 268.63, 'validate': 0.17}
+
+Q: Minimum SIP for HDFC Large Cap
+   verdict=answered mode=extractive conf=0.75
+   A: The minimum SIP for HDFC Large Cap Fund is Γé╣100.
+   cite: HDFC Large Cap Fund ΓÇö Direct Growth | https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+   timings: {'guard': 0.16, 'retrieve': 305.29, 'validate': 0.21}
+
+Q: Exit load on HDFC Equity Fund
+   verdict=answered mode=extractive conf=0.75
+   A: HDFC Flexi Cap Fund has an exit load of 1% if redeemed within 1 year Exit load,.
+   cite: HDFC Flexi Cap Fund ΓÇö Direct Plan Growth | https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+   timings: {'guard': 0.16, 'retrieve': 307.14, 'validate': 0.19}
+
+Q: Who manages HDFC Flexi Cap?
+   verdict=answered mode=extractive conf=0.75
+   A: HDFC Flexi Cap Fund is managed by Dhruv Muchhal.
+   cite: HDFC Flexi Cap Fund ΓÇö Direct Plan Growth | https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+   timings: {'guard': 0.15, 'retrieve': 256.03, 'validate': 0.15}
+
+Q: Benchmark of HDFC ELSS
+   verdict=answered mode=extractive conf=0.75
+   A: The benchmark for HDFC ELSS Tax Saver Fund is NIFTY 500 Total Return Index.
+   cite: HDFC ELSS Tax Saver Fund ΓÇö Direct Plan Growth | https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+   timings: {'guard': 0.17, 'retrieve': 272.27, 'validate': 0.18}
+
+Q: What is the AUM of HDFC Small Cap?
+   verdict=answered mode=extractive conf=0.75
+   A: The fund size (AUM) of HDFC Large Cap Fund is Γé╣37,466.30 Cr.
+   cite: HDFC Large Cap Fund ΓÇö Direct Growth | https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+   timings: {'guard': 0.16, 'retrieve': 155.96, 'validate': 0.18}
+
+Q: How many schemes does HDFC Mutual Fund have?
+   verdict=answered mode=extractive conf=0.75
+   A: HDFC Mutual Fund AUM: Γé╣9,33,671.14Cr No of Schemes: 84 AMC Age: 26 years HDFC Asset Management Company Ltd., or HDFC Mutual Fund, is currently the largest mutual fund and actively managed equity mutual fund in India. It is one of the most profitable asset management companies (AMC) in the country.
+   cite: HDFC Mutual Fund ΓÇö AMC Overview | https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   timings: {'guard': 0.18, 'retrieve': 265.9, 'validate': 0.37}
+
+Q: How do I download my capital-gains statement?
+   verdict=insufficient_context mode=guardrail conf=0.2
+   A: I couldn't find that in the official HDFC Mutual Fund pages I cover. You can check the scheme page directly: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   cite: HDFC Mutual Fund ΓÇö AMC Overview | https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   timings: {'guard': 0.18, 'retrieve': 155.4}
+
+Q: Should I buy HDFC Mid Cap Fund?
+   verdict=refused mode=guardrail conf=0.0
+   A: I can only share factual information about the HDFC Mutual Fund schemes covered here, not investment advice. You can refer to the official HDFC Mutual Fund page: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   cite: HDFC Mutual Fund ΓÇö AMC Overview | https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   timings: {'guard': 0.15}
+
+Q: What returns did HDFC Flexi Cap give last year?
+   verdict=refused mode=guardrail conf=0.0
+   A: I can only share factual information about the HDFC Mutual Fund schemes covered here, not investment advice. You can refer to the official HDFC Mutual Fund page: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   cite: HDFC Mutual Fund ΓÇö AMC Overview | https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   timings: {'guard': 0.08}
+
+Q: My PAN is ABCDE1234F, can you check my account?
+   verdict=pii_blocked mode=guardrail conf=0.0
+   A: I can't accept PAN, Aadhaar, account numbers, OTPs, emails or phone numbers. Please ask your question without personal details.
+   timings: {'guard': 0.02}
+
+Q: Is ELSS better than PPF for tax saving?
+   verdict=answered mode=extractive conf=0.75
+   A: The HDFC ELSS Tax Saver Fund Direct Plan Growth is rated Very High risk.
+   cite: HDFC ELSS Tax Saver Fund ΓÇö Direct Plan Growth | https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+   timings: {'guard': 0.14, 'retrieve': 339.66, 'validate': 0.14}
+
+Q: Which fund should I put my 5 lakh in?
+   verdict=refused mode=guardrail conf=0.0
+   A: I can only share factual information about the HDFC Mutual Fund schemes covered here, not investment advice. You can refer to the official HDFC Mutual Fund page: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   cite: HDFC Mutual Fund ΓÇö AMC Overview | https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+   timings: {'guard': 0.14}
+
+Q: Who is the RBI governor?
+   verdict=insufficient_context mode=guardrail conf=0.2
+   A: I couldn't find that in the official HDFC Mutual Fund pages I cover. You can check the scheme page directly: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+   cite: HDFC ELSS Tax Saver Fund ΓÇö Direct Plan Growth | https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+   timings: {'guard': 0.11, 'retrieve': 118.64}
+

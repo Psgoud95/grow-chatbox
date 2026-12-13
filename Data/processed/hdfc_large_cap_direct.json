@@ -1,0 +1,98 @@
+{
+  "source_id": "hdfc_large_cap_direct",
+  "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+  "title": "HDFC Large Cap Fund — Direct Growth",
+  "doc_type": "scheme",
+  "scheme": "HDFC Large Cap Fund",
+  "category": "Large Cap",
+  "fetched_at": "2026-12-07T14:06:57Z",
+  "content_hash": "dd6bc4f96e99a8766190a4734bb80178edfe5bb14558bb3ad72ff24de0c8526c",
+  "extractor": "bs4+layout-main/v1",
+  "sections": [
+    {
+      "heading": "Scheme snapshot",
+      "level": 2,
+      "text": "HDFC Large Cap Fund is a mutual fund scheme in the Large Cap category from HDFC Mutual Fund. Expense ratio: 1.00%. Minimum SIP: ₹100. Fund size (AUM): ₹37,466.30 Cr. Rating: 4. NAV as of 04 Dec '26. Latest NAV: ₹1,286.99. HDFC Large Cap Fund is rated Very High risk on the riskometer. Rahul Baijal is the Current Fund Manager of HDFC Large Cap Fund Direct Growth fund. The latest NAV as of 04 Dec 2026 is ₹1,286.99. The HDFC Large Cap Fund Direct Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year",
+      "order": 1
+    },
+    {
+      "heading": "Investment objective",
+      "level": 2,
+      "text": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.",
+      "order": 2
+    },
+    {
+      "heading": "Fund benchmark",
+      "level": 2,
+      "text": "Fund benchmark: NIFTY 100 Total Return Index.",
+      "order": 3
+    },
+    {
+      "heading": "Exit load",
+      "level": 2,
+      "text": "Exit load of 1% if redeemed within 1 year Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st 2020",
+      "order": 4
+    }
+  ],
+  "facts": {
+    "category": "Large Cap",
+    "scheme": "HDFC Large Cap Fund",
+    "expense_ratio_direct": {
+      "value": "1.00%",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "min_sip": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "aum": {
+      "value": "₹37,466.30 Cr",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "nav": {
+      "value": "₹1,286.99",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "rating": {
+      "value": "4",
+      "section": "Scheme snapshot",
+      "confidence": 0.8
+    },
+    "riskometer": {
+      "value": "Very High",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "benchmark": {
+      "value": "NIFTY 100 Total Return Index",
+      "section": "Fund benchmark",
+      "confidence": 0.95
+    },
+    "exit_load": {
+      "value": "1% if redeemed within 1 year",
+      "section": "Exit load",
+      "confidence": 0.9
+    },
+    "stamp_duty": {
+      "value": "0.005%",
+      "section": "Exit load",
+      "confidence": 0.85
+    },
+    "min_lumpsum": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "fund_manager": {
+      "value": "Rahul Baijal",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    }
+  },
+  "warnings": [],
+  "html_hash": "f8f5db9ea5cf66ecf0d08aa0d88c40b5f3643ef74562bc6430be809c7ade7151"
+}

@@ -1,0 +1,68 @@
+corpus_version: '2026-12-07'
+amc: HDFC Mutual Fund
+pages:
+- id: amc_hdfc
+  title: HDFC Mutual Fund — AMC Overview
+  url: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+  doc_type: amc
+  scheme: null
+  category: null
+  aliases:
+  - HDFC Mutual Fund
+  - HDFC MF
+  - HDFC AMC
+- id: hdfc_large_cap_direct
+  title: HDFC Large Cap Fund — Direct Growth
+  url: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+  doc_type: scheme
+  scheme: HDFC Large Cap Fund
+  category: Large Cap
+  aliases:
+  - HDFC Large Cap Fund
+  - HDFC Large Cap
+  - Large Cap Fund
+  - HDFC Top 100 Fund
+  - Large Cap
+  - large cap fund
+- id: hdfc_flexi_cap_direct
+  title: HDFC Flexi Cap Fund — Direct Plan Growth
+  url: https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth
+  doc_type: scheme
+  scheme: HDFC Flexi Cap Fund
+  category: Flexi Cap
+  aliases:
+  - HDFC Flexi Cap Fund
+  - HDFC Flexi Cap
+  - HDFC Equity Fund
+  - HDFC Equity
+  - Flexi Cap
+  - flexi cap fund
+- id: hdfc_elss_direct
+  title: HDFC ELSS Tax Saver Fund — Direct Plan Growth
+  url: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+  doc_type: scheme
+  scheme: HDFC ELSS Tax Saver Fund
+  category: ELSS
+  aliases:
+  - HDFC ELSS Tax Saver Fund
+  - HDFC ELSS
+  - HDFC Tax Saver
+  - ELSS Tax Saver Fund
+  - ELSS Tax Saver
+  - ELSS
+  - ELSS fund
+  - tax saver
+- id: hdfc_mid_cap_direct
+  title: HDFC Mid Cap Fund — Direct Growth
+  url: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+  doc_type: scheme
+  scheme: HDFC Mid Cap Fund
+  category: Mid Cap
+  aliases:
+  - HDFC Mid Cap Fund
+  - HDFC Mid Cap
+  - HDFC Midcap
+  - Mid Cap Fund
+  - Mid Cap
+  - mid cap fund
+  - midcap

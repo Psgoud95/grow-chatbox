@@ -1,0 +1,98 @@
+{
+  "source_id": "hdfc_flexi_cap_direct",
+  "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+  "title": "HDFC Flexi Cap Fund — Direct Plan Growth",
+  "doc_type": "scheme",
+  "scheme": "HDFC Flexi Cap Fund",
+  "category": "Flexi Cap",
+  "fetched_at": "2026-12-07T14:06:57Z",
+  "content_hash": "f6185dab1aa74131dae93a4f9ecd5437ba86a0233d20f3f51ae3d417359465a8",
+  "extractor": "bs4+layout-main/v1",
+  "sections": [
+    {
+      "heading": "Scheme snapshot",
+      "level": 2,
+      "text": "HDFC Flexi Cap Fund is a mutual fund scheme in the Flexi Cap category from HDFC Mutual Fund. Expense ratio: 0.74%. Minimum SIP: ₹100. Fund size (AUM): ₹1,10,441.27 Cr. Rating: 5. NAV as of 04 Dec '26. Latest NAV: ₹2,438.96. HDFC Flexi Cap Fund is rated Very High risk on the riskometer. Dhruv Muchhal is the Current Fund Manager of HDFC Flexi Cap Direct Plan Growth fund. The latest NAV as of 04 Dec 2026 is ₹2,438.96. The HDFC Flexi Cap Direct Plan Growth is rated Very High risk. Minimum SIP Investment is set to ₹100. Minimum Lumpsum Investment is ₹100. Exit load of 1% if redeemed within 1 year",
+      "order": 1
+    },
+    {
+      "heading": "Investment objective",
+      "level": 2,
+      "text": "The scheme seeks to generate capital appreciation / income from a portfolio, predominantly invested in equity & equity related instruments.",
+      "order": 2
+    },
+    {
+      "heading": "Fund benchmark",
+      "level": 2,
+      "text": "Fund benchmark: NIFTY 500 Total Return Index.",
+      "order": 3
+    },
+    {
+      "heading": "Exit load",
+      "level": 2,
+      "text": "Exit load of 1% if redeemed within 1 year Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st 2020",
+      "order": 4
+    }
+  ],
+  "facts": {
+    "category": "Flexi Cap",
+    "scheme": "HDFC Flexi Cap Fund",
+    "expense_ratio_direct": {
+      "value": "0.74%",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "min_sip": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "aum": {
+      "value": "₹1,10,441.27 Cr",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "nav": {
+      "value": "₹2,438.96",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "rating": {
+      "value": "5",
+      "section": "Scheme snapshot",
+      "confidence": 0.8
+    },
+    "riskometer": {
+      "value": "Very High",
+      "section": "Scheme snapshot",
+      "confidence": 0.95
+    },
+    "benchmark": {
+      "value": "NIFTY 500 Total Return Index",
+      "section": "Fund benchmark",
+      "confidence": 0.95
+    },
+    "exit_load": {
+      "value": "1% if redeemed within 1 year",
+      "section": "Exit load",
+      "confidence": 0.9
+    },
+    "stamp_duty": {
+      "value": "0.005%",
+      "section": "Exit load",
+      "confidence": 0.85
+    },
+    "min_lumpsum": {
+      "value": "₹100",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    },
+    "fund_manager": {
+      "value": "Dhruv Muchhal",
+      "section": "Scheme snapshot",
+      "confidence": 0.9
+    }
+  },
+  "warnings": [],
+  "html_hash": "b648383a978eef11581e2552c498f0700c0c2913fb8d0d8ed4de8a1cb8d29a56"
+}
