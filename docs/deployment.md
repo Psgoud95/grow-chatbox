@@ -15,6 +15,17 @@ Vercel is an excellent host for the UI. Running the whole app as Vercel serverle
 functions is possible in principle but fights three platform limits — see
 [All-Vercel option](#all-vercel-option-not-recommended).
 
+**This deployment**
+
+| Piece | URL | Host | Source |
+|---|---|---|---|
+| React UI | <https://grow-chatbox.vercel.app> | Vercel (`grow-chatbox`) | built from `web/` |
+| API | <https://grow-chatbox-api.onrender.com> | Render (`render.yaml`) | repository `main` |
+
+The UI talks to the API directly over HTTPS (no proxy), so the backend's `CORS_ORIGINS`
+must contain the Vercel origin. Both services rebuild from the repository; no build
+output is committed.
+
 ---
 
 ## 1. Before you deploy
@@ -78,6 +89,30 @@ during the deploy (or you can commit its 1.4 MB and skip the index steps).
 ## 3. Backend — Render (recommended)
 
 Render runs a normal process with a writable disk, which is what Chroma and ONNX expect.
+
+### One-click blueprint (used for this deployment)
+
+The repository ships [`render.yaml`](../render.yaml), so the service can be created without
+clicking through every field:
+
+1. Open
+   <https://render.com/deploy?repo=https://github.com/Psgoud95/grow-chatbox>
+   (the **Deploy to Render** button in the README) and authorize Render for GitHub.
+2. Render reads `render.yaml` and shows one service, `grow-chatbox-api`, on the free plan in
+   Singapore. Apply the blueprint.
+3. When prompted for `GROQ_API_KEY`, paste the key (it is stored as a secret, never in git).
+   Leaving it blank deploys in deterministic `extractive` mode.
+4. Wait for the build (installs requirements, rebuilds extraction → chunks → Chroma, downloads
+   the MiniLM ONNX model once) and the health check on `/api/health`.
+5. The service URL is `https://grow-chatbox-api.onrender.com` (or the name Render shows if that
+   subdomain is taken). If it differs, update `VITE_API_BASE` in the Vercel project and
+   `CORS_ORIGINS` here, then redeploy both — see [Changing the API URL](#changing-the-api-url).
+
+Free instances spin down after ~15 minutes idle; the first request afterwards can take 30–60 s.
+ONNX + Chroma want roughly 400 MB, which is close to the free 512 MB ceiling — if the service
+logs an out-of-memory restart, move it to a 2 GB (`starter`) instance; nothing else changes.
+
+### Manual setup
 
 1. **New → Web Service**, connect the repository.
 2. **Runtime:** Python 3.12.
@@ -149,6 +184,22 @@ Keep a single instance: sessions and the rate limiter are in memory.
 
 ## 4. Frontend — Vercel
 
+The production project is already created (`grow-chatbox`, framework Vite, output `dist`,
+build env `VITE_API_BASE=https://grow-chatbox-api.onrender.com`) and serves
+<https://grow-chatbox.vercel.app>.
+
+Redeploy after a UI change, from `web/` with the Vercel CLI:
+
+```powershell
+$env:VERCEL_TOKEN = "<token>"      # never commit this
+npx vercel@latest deploy --prod --yes --token $env:VERCEL_TOKEN
+```
+
+To make Vercel rebuild automatically on every push instead, install the GitHub app for the
+account (<https://github.com/apps/vercel>) and relink the project to
+`Psgoud95/grow-chatbox` with **Root Directory** `web`. The settings otherwise match a manual
+import:
+
 1. **Add New → Project**, import the same repository.
 2. **Root Directory:** `web`
 3. **Framework Preset:** Vite (auto-detected)
@@ -166,14 +217,15 @@ Keep a single instance: sessions and the rate limiter are in memory.
 8. Deploy. Then add the final Vercel domain to the backend's `CORS_ORIGINS` and
    redeploy/restart the backend.
 
-CLI alternative from the repo root:
+### Changing the API URL
 
-```powershell
-cd web
-npx vercel link
-npx vercel env add VITE_API_BASE production
-npx vercel --prod
-```
+If the Render service lands on a different subdomain:
+
+1. Vercel → `grow-chatbox` → Settings → Environment Variables → set `VITE_API_BASE` to the
+   new origin, then redeploy (the value is baked into the bundle).
+2. Render → `grow-chatbox-api` → Environment → set `CORS_ORIGINS` to
+   `https://grow-chatbox.vercel.app` (comma-separate any preview domains), then restart.
+3. Re-run the checklist in [section 6](#6-post-deploy-checklist).
 
 ### Alternative: proxy `/api` through Vercel
 

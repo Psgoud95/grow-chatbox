@@ -274,12 +274,22 @@ to the command shown in [Quickstart](#2-quickstart-windows-powershell).
 insufficiency) and fails if any answer breaks the contract. `make lint` is a syntax check
 (`compileall`); install `ruff` for style linting.
 
-Deployment (Vercel UI + Render API, environment variables, and the all-Vercel caveats):
-[`docs/deployment.md`](docs/deployment.md).
+## 12. Deployment
+
+| Piece | URL | Host |
+|---|---|---|
+| Chat UI | <https://grow-chatbox.vercel.app> | Vercel |
+| API | <https://grow-chatbox-api.onrender.com> | Render (free instance, sleeps when idle) |
+
+The API needs a long-lived process with a writable disk, so it runs on Render via
+[`render.yaml`](render.yaml); Vercel hosts the static React build. Full steps, environment
+variables and the all-Vercel caveats: [`docs/deployment.md`](docs/deployment.md).
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Psgoud95/grow-chatbox)
 
 ---
 
-## 12. Troubleshooting
+## 13. Troubleshooting
 
 **`cygrpc` DLL blocked / `import grpc` fails.** Some Windows application-control policies block the
 gRPC native DLL that Chroma imports for telemetry even when telemetry is off. `app/core/chroma_compat.py`

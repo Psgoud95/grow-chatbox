@@ -37,3 +37,6 @@ One line per phase; artifact paths are relative to the repo root. Snapshot date 
 
 ## Phase 11 — Evaluation, tests, docs
 - Added `Data/eval/golden_set.jsonl` (85 generated/reviewed cases), `app/eval/run_eval.py` (accuracy, refusals, PII, citation validity, contract, groundedness, p50/p95; non-zero exit on misses), 49 pytest tests, `scripts/demo.py`, `scripts/build_golden_set.py`, README, Makefile, `.env.example`, `.gitignore`, `docs/rag_walkthrough.md`.
+
+## Phase 12 — Deployment
+- Added `render.yaml` (Python 3.12 free web service, index rebuilt at build time, `/api/health` check, `CORS_ORIGINS` pinned to the Vercel origin) and rewrote `docs/deployment.md` around the one-click Render blueprint; Vercel keeps the static UI (`grow-chatbox`) with `VITE_API_BASE` baked in, because the Hobby 250 MB function limit cannot hold ChromaDB + ONNX (~450 MB unpacked).

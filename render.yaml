@@ -1,0 +1,44 @@
+# Render blueprint — FastAPI + ChromaDB backend.
+#
+# The React UI lives on Vercel (project `grow-chatbox`); this service is the API.
+# Deploy with the button in README.md / docs/deployment.md, or run
+# `render deploys create` from the dashboard once this file is on `main`.
+#
+# The index is rebuilt during the build from the committed HTML snapshots, so
+# `Data/chroma` never has to be in git. The build downloads the MiniLM ONNX
+# model once; the runtime filesystem keeps it.
+services:
+  - type: web
+    name: grow-chatbox-api
+    runtime: python
+    plan: free
+    region: singapore
+    branch: main
+    healthCheckPath: /api/health
+    autoDeploy: true
+    buildCommand: >-
+      pip install -r requirements.txt &&
+      python -m app.ingest.loader --offline &&
+      python -m app.ingest.chunker &&
+      python -m app.ingest.chunk_qa &&
+      python -m app.ingest.indexer
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: PYTHONIOENCODING
+        value: utf-8
+      # Prompted for in the Render dashboard on first deploy; keep it secret.
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: qwen/qwen3.8-27b
+      # Vercel production origin of the UI.
+      - key: CORS_ORIGINS
+        value: https://grow-chatbox.vercel.app
+      - key: DEBUG
+        value: "false"
+      - key: MIN_SIMILARITY
+        value: "0.42"
+      - key: ALLOW_EXTRACTIVE_FALLBACK
+        value: "true"
